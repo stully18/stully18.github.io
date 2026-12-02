@@ -1,126 +1,372 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Shane Tully | Software Engineer</title>
-  <meta name="description" content="Shane Tully builds industrial software, real-time data systems, and full-stack applications. Explore his work at Steel Dynamics and selected projects.">
-  <meta name="theme-color" content="#11191d">
-  <meta property="og:title" content="Shane Tully | Software Engineer">
-  <meta property="og:description" content="Industrial software, real-time data systems, and full-stack applications.">
-  <meta property="og:url" content="https://shanetully.dev/">
-  <link rel="canonical" href="https://shanetully.dev/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="portfolio.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shane Tully | Software Engineer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23121212%22 rx=%2220%22/><text x=%2250%22 y=%2265%22 font-family=%22Arial%22 font-size=%2250%22 fill=%22%2364ffda%22 text-anchor=%22middle%22 font-weight=%22bold%22>ST</text></svg>">
+
+    <meta name="description" content="Shane Tully builds industrial software and full-stack applications. Explore his Steel Dynamics internship and selected projects.">
+    <meta name="theme-color" content="#121212">
+    <meta property="og:title" content="Shane Tully | Software Engineer">
+    <meta property="og:description" content="Industrial software, real-time data systems, and full-stack applications.">
+    <meta property="og:image" content="https://stully18.github.io/assets/preview.png">
+    <meta property="og:url" content="https://stully18.github.io">
+    <meta property="og:type" content="website">
 </head>
-<body id="home">
-  <a class="skip" href="#main-content">Skip to content</a>
-  <header class="shell masthead">
-    <a class="wordmark" href="#home">Shane Tully<span>.</span></a>
-    <nav aria-label="Main navigation">
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#home" class="logo">ST<span class="logo-dot">.</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="assets/Shane_Tully_Resume.pdf" target="_blank" rel="noopener" class="nav-resume-btn">Resume</a></li>
+            </ul>
+            <button class="burger" id="burger" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
     </nav>
-    <a class="resume" href="assets/Shane_Tully_Resume.pdf">Résumé</a>
-  </header>
-  <main id="main-content">
-    <section class="shell hero" aria-labelledby="hero-title">
-      <div>
-        <p class="eyebrow">Shane Tully / Software Engineer</p>
-        <h1 id="hero-title">I build software for <em>real-time operations.</em></h1>
-        <p class="intro">At Steel Dynamics, I built production software for steelmaking. At Rider University, I study software engineering and cybersecurity and build full-stack applications.</p>
-        <div class="actions">
-          <a class="button primary" href="#experience">Explore my experience</a>
-          <a class="button" href="assets/Shane_Tully_Resume.pdf" download>Download résumé</a>
-        </div>
-      </div>
-      <aside class="snapshot" aria-label="Steel Dynamics internship highlights">
-        <p class="eyebrow">Steel Dynamics / Sinton, TX</p>
-        <dl>
-          <div><dt>6+</dt><dd>production SCADA/HMI applications</dd></div>
-          <div><dt>20+</dt><dd>plant operators and metallurgists using the applications</dd></div>
-          <div><dt>150+</dt><dd>heats processed per week by those teams</dd></div>
-        </dl>
-      </aside>
-    </section>
 
-    <section class="light" id="experience">
-      <div class="shell section">
-        <p class="eyebrow">Experience</p>
-        <div class="section-heading">
-          <div>
-            <h2>Steel Dynamics</h2>
-            <p class="role">Software Engineering Intern</p>
-          </div>
-          <p class="meta">Sinton, TX<br>June 2025 – August 2026</p>
-        </div>
-        <div class="work-grid">
-          <article><h3>Caster controls modernization</h3><p>Led the migration of a Level 2 caster model off a legacy Oracle/Borland system. Built a Python REST gateway that wrote computed values to the DSC Kernel’s shared-memory interface to synchronize real-time process data. Used an AI-assisted unit-testing workflow that cut development time and workload by 50%.</p></article>
-          <article><h3>Operator applications</h3><p>Built 6+ production applications in Ignition Perspective with real-time tag bindings, event-driven Jython and Python scripts, and SQL-backed Named Queries.</p></article>
-          <article><h3>Alloy recommendation pipeline</h3><p>Streamed spectrometer readings through an alloy recommendation model to four operator stations using FastAPI. Trained and deployed a random forest regressor for treatment sample counts across 30+ steel grades, reaching 88% validation accuracy.</p></article>
-          <article><h3>Production data and reporting</h3><p>Worked across three SQL Server production databases and authored 15+ stored procedures and parameterized queries spanning 10,000+ chemistry records for live dashboards and run history.</p></article>
-        </div>
-      </div>
-    </section>
+    <div class="nav-overlay" id="nav-overlay"></div>
 
-    <section class="shell section" id="projects">
-      <h2>Selected projects</h2>
-      <div class="project-grid">
-        <article class="project">
-          <p class="eyebrow">Full-stack fintech / Dec 2025 – Present</p>
-          <h3>StackSmart</h3>
-          <p>Helps college students compare paying down debt with investing. Four tools use live S&amp;P 500 and ETF data to model outcomes, including 30-year wealth projections. Supabase authentication and PostgreSQL Row-Level Security isolate each user’s financial records.</p>
-          <p class="stack">Next.js · TypeScript · FastAPI · PostgreSQL · Supabase · Chart.js</p>
-          <div class="actions">
-            <a class="button primary" href="https://stacksmart.dev/">Visit StackSmart</a>
-            <a class="button" href="https://github.com/stully18/StackSmart">Source code</a>
-          </div>
-        </article>
-        <article class="project">
-          <p class="eyebrow">Performance research / Sep – Dec 2024</p>
-          <h3>Multithreading Performance Engine</h3>
-          <p>Analyzed 500+ test runs using automated reporting and Matplotlib visualizations. Identified optimizations that reduced runtime by 73.5% and documented the findings in a research paper.</p>
-          <p class="stack">Python · threading · Matplotlib · psutil</p>
-          <div class="actions">
-            <a class="button" href="https://drive.google.com/file/d/1bPvGhaxRi8FbII-n7tJDwLJNCXQoK9uJ/view">Read the research paper</a>
-          </div>
-        </article>
-      </div>
-      <p class="archive"><a href="malware.html">Also explore the PyTorch malware detection case study</a></p>
-    </section>
+    <main id="main-content">
 
-    <div class="light">
-      <section class="shell section" id="skills">
-        <h2>Technical skills</h2>
-        <div class="work-grid">
-          <article><h3>Languages</h3><p>Python, Java, C#, JavaScript, TypeScript, SQL, HTML/CSS, Bash, Jython</p></article>
-          <article><h3>Web &amp; APIs</h3><p>React, Next.js, FastAPI, Flask, Tailwind CSS, REST APIs</p></article>
-          <article><h3>Data &amp; machine learning</h3><p>SQL Server, PostgreSQL, Supabase, PyTorch, pandas, NumPy, scikit-learn, JWT authentication, Row-Level Security, data governance, AI/ML pipelines</p></article>
-          <article><h3>Industrial &amp; developer tools</h3><p>Ignition SCADA/HMI, SSMS, Git, Docker, AWS, Linux, VS Code, PyCharm, Lean Six Sigma, Agile/Scrum</p></article>
-        </div>
-      </section>
-      <section class="shell section about" id="about">
-        <h2>Education &amp; leadership</h2>
-        <div class="work-grid">
-          <article><h3>Rider University</h3><p>B.S. in Computer Science, expected May 2027. Concentration in Software Engineering and minor in Cybersecurity.</p></article>
-          <article><h3>Student leadership</h3><p>As ACM chapter vice president, I lead planning for Rider’s first student-run hackathon, including sponsorship, workshops, and judging. I also serve as vice president of academics for Sigma Phi Epsilon.</p></article>
-        </div>
-      </section>
-    </div>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="hero-greeting animate-on-scroll">Hi, I'm</p>
+                <h1 class="hero-name animate-on-scroll">Shane Tully</h1>
+                <p class="hero-tagline animate-on-scroll">Full-Stack Engineer &middot; Cybersecurity &middot; AI/ML</p>
+                <p class="hero-description animate-on-scroll">I build industrial software, real-time data systems, and full-stack applications. I worked on production steelmaking software at Steel Dynamics and study software engineering and cybersecurity at Rider University.</p>
+                <div class="hero-cta animate-on-scroll">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="assets/Shane_Tully_Resume.pdf" target="_blank" rel="noopener" class="btn btn-outline">Download Resume</a>
+                </div>
+            </div>
+            <div class="hero-glow"></div>
+        </section>
 
-    <section class="shell section contact" id="contact">
-      <h2>Get in touch</h2>
-      <div class="actions">
-        <a class="button primary" href="mailto:tullys@rider.edu">Email me</a>
-        <a class="button" href="https://github.com/stully18">GitHub</a>
-        <a class="button" href="https://www.linkedin.com/in/shane-tully-swe/">LinkedIn</a>
-      </div>
-    </section>
-  </main>
-  <footer class="shell footer"><span>Shane Tully</span><a href="#home">Back to top</a></footer>
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-label animate-on-scroll">About</h2>
+                <div class="about-layout">
+                    <div class="about-text animate-on-scroll">
+                        <p>I'm a Computer Science student at <strong>Rider University</strong> (Class of 2027) with a concentration in Software Engineering and a minor in Cybersecurity. I build full-stack applications with modern tools like React, FastAPI, and PyTorch, and I'm driven by solving complex problems with clean, efficient code.</p>
+                        <p>Outside of code, I lead as Vice President of ACM and SigEp's Learning Community, organizing hackathons, coding workshops, and mentor programs that impact dozens of students.</p>
+                    </div>
+                    <div class="about-highlights">
+                        <div class="highlight-card animate-on-scroll">
+                            <div class="highlight-icon"><i class="fas fa-graduation-cap"></i></div>
+                            <div class="highlight-info">
+                                <span class="highlight-metric">Class of 2027</span>
+                                <span class="highlight-label">BS Computer Science</span>
+                            </div>
+                        </div>
+                        <div class="highlight-card animate-on-scroll">
+                            <div class="highlight-icon"><i class="fas fa-shield-halved"></i></div>
+                            <div class="highlight-info">
+                                <span class="highlight-metric">Cybersecurity</span>
+                                <span class="highlight-label">Minor &middot; Rider University</span>
+                            </div>
+                        </div>
+                        <div class="highlight-card animate-on-scroll">
+                            <div class="highlight-icon"><i class="fas fa-users"></i></div>
+                            <div class="highlight-info">
+                                <span class="highlight-metric">2x VP</span>
+                                <span class="highlight-label">ACM Chapter &middot; SigEp</span>
+                            </div>
+                        </div>
+                        <div class="highlight-card animate-on-scroll">
+                            <div class="highlight-icon"><i class="fas fa-trophy"></i></div>
+                            <div class="highlight-info">
+                                <span class="highlight-metric">Hackathon Founder</span>
+                                <span class="highlight-label">Rider's First Student-Run</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-label animate-on-scroll">Projects</h2>
+                <div class="project-grid">
+
+                    <article class="project-card animate-on-scroll">
+                        <div class="project-header">
+                            <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+                            <span class="project-date">Dec 2025 &ndash; Present</span>
+                        </div>
+                        <h3>StackSmart</h3>
+                        <p>Full-stack fintech platform for college students to optimize debt repayment vs. investing. Integrates live S&P 500/ETF market data with 4 financial tools and 30-year wealth projection visualizations.</p>
+                        <ul class="project-bullets">
+                            <li>Secure REST API with FastAPI, Supabase JWT auth, and Row-Level Security on multi-tenant PostgreSQL</li>
+                            <li>React and Chart.js power four tools for debt repayment, investing, 401(k) planning, and Roth IRA planning</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Next.js</span>
+                            <span>TypeScript</span>
+                            <span>FastAPI</span>
+                            <span>Supabase</span>
+                            <span>PostgreSQL</span>
+                            <span>Chart.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/stully18/StackSmart" target="_blank" rel="noopener" aria-label="View StackSmart on GitHub"><i class="fab fa-github"></i> Code</a>
+                            <a href="https://stacksmart.dev" target="_blank" rel="noopener" aria-label="View StackSmart live site"><i class="fas fa-arrow-up-right-from-square"></i> Live</a>
+                            <a href="https://www.linkedin.com/posts/shane-tully-swe_fintech-buildinginpublic-softwaredevelopment-activity-7449516369320062977-JVLv" target="_blank" rel="noopener" aria-label="Watch StackSmart demo video"><i class="fab fa-linkedin"></i> Demo</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card animate-on-scroll">
+                        <div class="project-header">
+                            <div class="project-icon"><i class="fas fa-shield-virus"></i></div>
+                            <span class="project-date">Jan &ndash; Apr 2025</span>
+                        </div>
+                        <h3>PyTorch Malware Detection</h3>
+                        <p>Deep neural network trained on 200K+ PE executable samples, achieving 96% detection accuracy through hyperparameter tuning and cross-validation.</p>
+                        <ul class="project-bullets">
+                            <li>Feature extraction pipeline parsing 50+ binary attributes, reducing false positives by 40% vs. baseline</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>PyTorch</span>
+                            <span>Scikit-Learn</span>
+                            <span>Pandas</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/stully18/MalwareDetectionModel" target="_blank" rel="noopener" aria-label="View Malware Detection on GitHub"><i class="fab fa-github"></i> Code</a>
+                            <a href="malware.html" aria-label="View Malware Detection case study"><i class="fas fa-book-open"></i> Case Study</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card animate-on-scroll">
+                        <div class="project-header">
+                            <div class="project-icon"><i class="fas fa-microchip"></i></div>
+                            <span class="project-date">Sep &ndash; Dec 2024</span>
+                        </div>
+                        <h3>Multithreading Performance Engine</h3>
+                        <p>Benchmarked concurrent vs. sequential prime computation across 500+ test runs, achieving 73.5% runtime reduction with real-time CPU/memory profiling.</p>
+                        <ul class="project-bullets">
+                            <li>Authored research paper "Beyond Moore's Law" analyzing thread scaling behavior and GIL contention</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Threading</span>
+                            <span>Matplotlib</span>
+                            <span>psutil</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://drive.google.com/file/d/1bPvGhaxRi8FbII-n7tJDwLJNCXQoK9uJ/view" target="_blank" rel="noopener" aria-label="View research paper"><i class="fas fa-file-lines"></i> Paper</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-label animate-on-scroll">Skills & Technologies</h2>
+                <div class="skills-grid">
+                    <div class="skill-category animate-on-scroll">
+                        <div class="skill-category-header">
+                            <i class="fas fa-code"></i>
+                            <h3>Languages</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">C#</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">TypeScript</span>
+                            <span class="skill-tag">SQL Server</span>
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">HTML/CSS</span>
+                            <span class="skill-tag">Bash</span>
+                            <span class="skill-tag">Jython</span>
+                        </div>
+                    </div>
+                    <div class="skill-category animate-on-scroll">
+                        <div class="skill-category-header">
+                            <i class="fas fa-layer-group"></i>
+                            <h3>Frameworks</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Next.js</span>
+                            <span class="skill-tag">FastAPI</span>
+                            <span class="skill-tag">Flask</span>
+                            <span class="skill-tag">PyTorch</span>
+                            <span class="skill-tag">Pandas</span>
+                            <span class="skill-tag">NumPy</span>
+                            <span class="skill-tag">Scikit-Learn</span>
+                            <span class="skill-tag">Tailwind CSS</span>
+                        </div>
+                    </div>
+                    <div class="skill-category animate-on-scroll">
+                        <div class="skill-category-header">
+                            <i class="fas fa-wrench"></i>
+                            <h3>Developer Tools</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">AWS</span>
+                            <span class="skill-tag">Linux</span>
+                            <span class="skill-tag">Supabase</span>
+                            <span class="skill-tag">VS Code</span>
+                            <span class="skill-tag">PyCharm</span>
+                            <span class="skill-tag">Ignition SCADA</span>
+                            <span class="skill-tag">SSMS</span>
+                        </div>
+                    </div>
+                    <div class="skill-category animate-on-scroll">
+                        <div class="skill-category-header">
+                            <i class="fas fa-diagram-project"></i>
+                            <h3>Concepts</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">REST APIs</span>
+                            <span class="skill-tag">JWT Auth</span>
+                            <span class="skill-tag">Row-Level Security</span>
+                            <span class="skill-tag">Multithreading</span>
+                            <span class="skill-tag">Agile/Scrum</span>
+                            <span class="skill-tag">SCADA/HMI</span>
+                            <span class="skill-tag">Data Governance</span>
+                            <span class="skill-tag">AI/ML Pipelines</span>
+                            <span class="skill-tag">Lean Six Sigma</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section">
+            <div class="container">
+                <h2 class="section-label animate-on-scroll">Experience</h2>
+                <div class="experience-timeline">
+
+                    <article class="experience-card animate-on-scroll">
+                        <div class="exp-marker"></div>
+                        <div class="exp-content">
+                            <div class="exp-header">
+                                <div>
+                                    <h3>Software Engineering Intern</h3>
+                                    <p class="exp-org">Steel Dynamics &middot; Sinton, TX</p>
+                                </div>
+                                <span class="exp-date">Jun 2025 &ndash; Aug 2026</span>
+                            </div>
+                            <ul class="exp-details">
+                                <li>Led the migration of a Level 2 caster model off a legacy Oracle/Borland system. Built a Python REST gateway that synchronized real-time process data through the DSC Kernel’s shared-memory interface.</li>
+                                <li>Used an AI-assisted unit-testing workflow that cut development time and workload by 50%.</li>
+                                <li>Built 6+ production SCADA/HMI applications in Ignition Perspective for 20+ operators and metallurgists processing 150+ heats per week.</li>
+                                <li>Built a FastAPI pipeline routing spectrometer readings to four operator stations. Trained a random forest regressor to predict treatment sample counts across 30+ steel grades, reaching 88% validation accuracy.</li>
+                                <li>Authored 15+ stored procedures and parameterized queries across three SQL Server production databases, covering 10,000+ chemistry records for operator dashboards and run history.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="experience-card animate-on-scroll">
+                        <div class="exp-marker"></div>
+                        <div class="exp-content">
+                            <div class="exp-header">
+                                <div>
+                                    <h3>Vice President</h3>
+                                    <p class="exp-org">Association for Computing Machinery &middot; Rider University</p>
+                                </div>
+                                <span class="exp-date">Sep 2025 &ndash; Present</span>
+                            </div>
+                            <ul class="exp-details">
+                                <li>Spearheading university's first student-run hackathon (25+ participants), owning end-to-end logistics including sponsor acquisition, workshop curriculum, and judging criteria</li>
+                                <li>Grew active membership by organizing monthly coding competitions and technical workshops covering Git, APIs, and full-stack development for 40+ CS students</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="experience-card animate-on-scroll">
+                        <div class="exp-marker"></div>
+                        <div class="exp-content">
+                            <div class="exp-header">
+                                <div>
+                                    <h3>VP of SigEp Learning Community</h3>
+                                    <p class="exp-org">Sigma Phi Epsilon (NJ Zeta Chapter)</p>
+                                </div>
+                                <span class="exp-date">Jul 2024 &ndash; Present</span>
+                            </div>
+                            <ul class="exp-details">
+                                <li>Designed and launched a mentor-matching program pairing 35 undergraduates with alumni by career field, contributing to a 20% year-over-year chapter GPA increase</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="experience-card animate-on-scroll">
+                        <div class="exp-marker"></div>
+                        <div class="exp-content">
+                            <div class="exp-header">
+                                <div>
+                                    <h3>Lift Operations Supervisor</h3>
+                                    <p class="exp-org">Mountain Creek Resort &middot; Vernon, NJ</p>
+                                </div>
+                                <span class="exp-date">Dec 2024 &ndash; Jan 2025</span>
+                            </div>
+                            <ul class="exp-details">
+                                <li>Managed real-time operations for 10+ staff across multiple chairlifts, making rapid decisions under pressure to maintain safety compliance during peak-capacity days</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container contact-container">
+                <h2 class="section-label animate-on-scroll">Get In Touch</h2>
+                <p class="contact-text animate-on-scroll">I'm currently open to internships and new opportunities. Whether you have a question or just want to connect, I'd love to hear from you.</p>
+                <a href="mailto:tullys@rider.edu" class="btn btn-primary contact-btn animate-on-scroll">Say Hello</a>
+                <div class="socials animate-on-scroll">
+                    <a href="https://github.com/stully18" target="_blank" rel="noopener" aria-label="GitHub profile"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/shane-tully-swe/" target="_blank" rel="noopener" aria-label="LinkedIn profile"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="assets/Shane_Tully_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+            </div>
+            <div class="footer-socials">
+                <a href="https://github.com/stully18" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/shane-tully-swe/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            </div>
+            <p class="footer-copy">&copy; 2026 Shane Tully</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
