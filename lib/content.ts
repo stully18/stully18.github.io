@@ -157,7 +157,7 @@ export const projects: Project[] = [
     links: [
       {
         label: "Research paper",
-        href: "https://drive.google.com/file/d/1bPvGhaxRi8FbII-n7tJDwLJNCXQoK9uJ/view",
+        href: "/Multithreading_Research_Paper.pdf",
         kind: "paper",
       },
     ],
